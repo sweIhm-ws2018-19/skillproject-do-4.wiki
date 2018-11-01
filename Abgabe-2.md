@@ -14,7 +14,7 @@ Optional
 Optional
 
 # Aufgabe 6
-![](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/UML/abgabe2/se_abgabe2_task6.pdf)
+[](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/UML/abgabe2/se_abgabe2_task6.pdf)
 
 # Aufgabe 7
 ![](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/UML/abgabe2/se_abgabe2_task7.png)
