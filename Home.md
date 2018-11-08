@@ -1,4 +1,4 @@
-- Alibi-Skill
+- Alibi-Skill ee
 - erwartet als Input: Datum, Uhrzeit, Zeitspanne.
 - zu von wem f\"ur wen? (Polizei, Prof, Mutti)
 - optionaler Input: Ort (check Kalender [auf alles], sonst aktueller Ort)
