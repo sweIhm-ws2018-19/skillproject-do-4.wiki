@@ -1,5 +1,8 @@
-Welcome to the skillproject-do-4 wiki!
-
-[Abgabe 1 befindet sich hier](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Abgabe-1)
-
-[Abgabe 2 befindet sich hier](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Abgabe-2)
+- Alibi-Skill
+- erwartet als Input: Datum, Uhrzeit, Zeitspanne.
+- zu von wem f\"ur wen? (Polizei, Prof, Mutti)
+- optionaler Input: Ort (check Kalender [auf alles], sonst aktueller Ort)
+- M\"ogliche Alibis: soziales, Event, Sportbet\"atigung, Schule, Studium, Arbeit
+- evtl. andere Person nennen, die auch dabei war (schwer zu implementieren)
+- Ergebnis: Ausgabe eines Alibis (aus google oder aus einer DB)
+- evtl werden \"Anderung im Kalender vorgenommmen (Konsistenz)
