@@ -3,4 +3,4 @@
 
 Name | User Story | Akzeptanzkriterien
 ----|-----|----
-start|der Skill muss sich starten lassen| <ul><li>test</li></ul>
+start|der Skill muss sich starten lassen| <ul><li test></ul>
