@@ -1,3 +1,9 @@
+Systemidee:
+- Systemvoraussetzungen
+- Features
+- Name
+- Preis
+
 - Alibi-Skill ee
 - erwartet als Input: Datum, Uhrzeit, Zeitspanne.
 - zu von wem f\"ur wen? (Polizei, Prof, Mutti)
