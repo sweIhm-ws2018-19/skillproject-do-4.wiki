@@ -2,4 +2,5 @@
 ## User stories
 
 foo | bar | baz
+----|-----|----
 hm|spam|cam
