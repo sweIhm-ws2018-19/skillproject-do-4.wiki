@@ -3,4 +3,4 @@
 
 Name | User Story | Akzeptanzkriterien
 ----|-----|----
-start|der Skill muss sich starten lassen| <ul><li>Alexa begrüßt den User</li></ul>
+start|Als user will ich den Skill starten können| <ul><li>Alexa begrüßt den User</li></ul>
