@@ -1,5 +1,10 @@
 # Alexa: gib mir ein Alibi
 
+## Nie wieder um eine Ausrede verlegen
+
+Wer kennt die Situation nicht? Besorgter Nachbar/Eltern/Polizei/Professor wollen unbedingt wissen, wo man gestern Nacht rumgetrieben habe, warum der Müll noch nicht rausgebracht oder die Abgabe nicht fertig sei. 
+ALEXA HILFT DIR!  
+
 Systemidee:
 - Systemvoraussetzungen
 - Features
