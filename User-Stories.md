@@ -1,6 +1,6 @@
 # Das hier muss in Issues umgewandelt werden.
 ## User stories
 
-foo | bar | baz
+Name | User Story | Akzeptanzkriterien
 ----|-----|----
-hm|spam|cam
+start|der Skill muss sich starten lassen| - foo
