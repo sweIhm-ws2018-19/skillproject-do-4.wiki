@@ -1,9 +1,11 @@
 # Alexa: gib mir ein Alibi
 
-## Nie wieder um eine Ausrede verlegen
-
-Wer kennt die Situation nicht? Besorgter Nachbar/Eltern/Polizei/Professor wollen unbedingt wissen, wo man gestern Nacht rumgetrieben habe, warum der Müll noch nicht rausgebracht oder die Abgabe nicht fertig sei. 
-ALEXA HILFT DIR!  
+Der Alexa-Skill "Alibi" verschafft auf Nachfrage ein Alibi. Der Nutzer gibt mündlich auf Nachfrage ein Datum, eine Uhrzeit und eine Zielgruppe, bspw. Eltern, die Polizei oder den Professor, an. Alexa durchsucht den Kalender nach einem Termin zu dem fraglichen Zeitpunkt. Wird sie nicht fündig, wird ein passendes Event erstellt und in den Kalender eingetragen. Das Event wird ausgegeben.
+<!--
+    Was soll das Produkt können?
+    Was ist das Besondere daran?
+    Wer ist der Anwender bzw. die Zielgruppe?
+    In welchem groben Zeitrahmen ist die Fertigstellung geplant?
 
 Systemidee:
 - Systemvoraussetzungen
@@ -20,5 +22,5 @@ Systemidee:
 - evtl. andere Person nennen, die auch dabei war (schwer zu implementieren)
 - Ergebnis: Ausgabe eines Alibis (aus google oder aus einer DB)
 - evtl werden \"Anderung im Kalender vorgenommmen (Konsistenz)
-
+-->
 [Prototyp](https://getstoryline.com/projects/53718?version=dev)
