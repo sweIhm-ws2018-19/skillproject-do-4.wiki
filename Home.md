@@ -13,3 +13,5 @@ Systemidee:
 - evtl. andere Person nennen, die auch dabei war (schwer zu implementieren)
 - Ergebnis: Ausgabe eines Alibis (aus google oder aus einer DB)
 - evtl werden \"Anderung im Kalender vorgenommmen (Konsistenz)
+
+[Prototyp](https://getstoryline.com/projects/53718?version=dev)
