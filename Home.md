@@ -3,7 +3,7 @@
 Das allgemeine Problem, dass jede Person kennt; man hat einen Termin verpasst, eine frist wurde nicht eingehalten oder man hat schlichtweg vergessen einen Termin warzunehmen.
 Für Menschen die einen triftigen Grund hatten oder kreative Ausreden haben, fallen die Folgen meist glimpflich aus. Für andere, denen die eine Begründung fehlt und eine kreative Starthilfe brauchen, ist die Antwort eine Bitte entfernt.
 
-Alexa, gib mir ein Alibi.
+_"Alexa, gib mir ein Alibi."_
 
 Der Alexa-Skill "Alibi" verschafft seinem Nutzer auf Nachfrage ein personalisiertes, überzeugendes Alibi.
 
