@@ -4,9 +4,9 @@
 # Anwendungsfallbeschreibung
 [Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/0/Fallbeschreibung.pdf)
 # Anwendungsfalldiagramm
-[Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/0/Anwendungsfalldiagramm.png)
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/0/Anwendungsfalldiagramm.png)
 # Fachklassenmodell
-[Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/0/Fachklassenmodell.png)
+![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/0/Fachklassenmodell.png)
 
 #Foo
 [bar](#Prototyp)
