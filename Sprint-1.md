@@ -1,1 +1,3 @@
-Hier steht kein Text von Goethe
+# Sprintziel
+
+# Zusammenfassung der relevanten User-Stories
