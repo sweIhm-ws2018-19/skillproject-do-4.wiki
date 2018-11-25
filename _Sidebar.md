@@ -4,6 +4,7 @@
     1. [Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-0#Anwendungsfallbeschreibung)
     1. [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-0#Anwendungsfalldiagramm)
     1. [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-0#Fachklassenmodell)
+1. [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1)
 
 
 
