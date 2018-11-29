@@ -6,6 +6,10 @@
 
 Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ich von...bis...gemacht?"
 
+# Realisierung
+
+[Realisierung in UML](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/Sprint%201.png)
+
 # Zusammenfassung
 
 - Der Benutzer soll Alexa mit "Alexa Alibi" starten können.
