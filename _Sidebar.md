@@ -7,7 +7,7 @@
 1. [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1)
     1. [Backlog](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1#Backlog)
     1. [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1#Sprintziel)
-    1. [Realisierung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1#Realisierung-in-UML)
+    1. [Realisierung in UML](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1#Realisierung-in-UML)
     1. [Zusammenfassung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-1#Zusammenfassung)
 
 
