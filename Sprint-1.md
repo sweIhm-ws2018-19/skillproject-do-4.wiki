@@ -8,7 +8,7 @@ Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ic
 
 # Realisierung
 
-[Realisierung in UML](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/Sprint%201.png)
+![Realisierung in UML](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/Sprint%201.png)
 
 # Zusammenfassung
 
