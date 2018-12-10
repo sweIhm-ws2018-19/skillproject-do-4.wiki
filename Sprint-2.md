@@ -4,7 +4,7 @@
 
 # Sprintziel
 
-Ziel: Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ich von...bis...gemacht.
+Ziel: Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ich von...bis... an ... gemacht.
 
 # Realisierung in UML
 
