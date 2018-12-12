@@ -7,3 +7,7 @@
 Ziel: Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ich von...bis...  gemacht?", Modellklassen für ortsspezifische Alibis.
 
 # Realisierung in UML
+
+#Zusammenfassung
+
+- Der Benutzer soll mit 2 Zeitangaben einen Zeitraum definieren können, wodurch Alexa ein mögliches Alibi zurückgibt.
