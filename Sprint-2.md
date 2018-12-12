@@ -8,6 +8,6 @@ Ziel: Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was h
 
 # Realisierung in UML
 
-#Zusammenfassung
+# Zusammenfassung
 
 - Der Benutzer soll mit 2 Zeitangaben einen Zeitraum definieren können, wodurch Alexa ein mögliches Alibi zurückgibt.
