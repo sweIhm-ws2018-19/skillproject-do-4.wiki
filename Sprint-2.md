@@ -7,7 +7,7 @@
 Ziel: Realisierung der grundsätzlichen Funktionalität der Abfrage "Alexa was habe ich von...bis...  gemacht?", Modellklassen für ortsspezifische Alibis.
 
 # Realisierung in UML
-[](!https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/Sprint%202.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-do-4/blob/master/Sprints/Sprint%202.png)
 
 # Zusammenfassung
 
