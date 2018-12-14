@@ -15,7 +15,10 @@
     1. [Realisierung in UML](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-2#Realisierung-in-UML)
     1. [Zusammenfassung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-2#Zusammenfassung)
 1. [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3)
-
-
+    1. [Backlog](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3#Backlog)
+    1. [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3#Sprintziel)
+    1. [UML Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3#UML-Diagramm)
+    1. [Zusammenfassung](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3#Zusammenfassung)
+    1. [Ausblick](https://github.com/sweIhm-ws2018-19/skillproject-do-4/wiki/Sprint-3#Ausblick)
 
 
